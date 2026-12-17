@@ -1,489 +1,340 @@
+<!--
+  MULTIMODAL AI SYSTEM
+  Premium GitHub Project README
+-->
 
-<!-- ================= PREMIUM HEADER ================= -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:8B5CF6&height=250&section=header&text=MultiModal%20AI%20System&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=See.%20Hear.%20Understand.%20Predict.&descAlignY=60&descSize=18" width="100%" />
-</p>
+<!-- BANNER: Add the final custom banner image here later -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:0E7490,100:6D28D9&height=8" width="100%" />
 
-<h1 align="center">🚀 MULTIMODAL AI SYSTEM</h1>
+# 🧠 MULTIMODAL AI SYSTEM
 
-<h3 align="center">
-  One Platform. Multiple AI Intelligence.
-</h3>
+### SEE · HEAR · UNDERSTAND · PREDICT
 
-<p align="center">
-  An Advanced AI-Powered Platform Integrating Image Classification,
-  Audio Classification and Human Pose Detection.
-</p>
+**One Platform. Multiple AI Intelligence.**
 
-<!-- ================= BADGES ================= -->
+An integrated Artificial Intelligence project bringing together Image Classification, Audio Classification and Human Pose Analysis.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow">
-  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv">
-  <img src="https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit">
-  <img src="https://img.shields.io/badge/AI-MultiModal-purple">
-  <img src="https://img.shields.io/badge/Status-In%20Development-yellow">
-</p>
+<br/>
 
-<p align="center">
-  <b>🖼️ IMAGE AI &nbsp; | &nbsp; 🎙️ AUDIO AI &nbsp; | &nbsp; 🧍 POSE AI</b>
-</p>
+<img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 
----
+<img src="https://img.shields.io/badge/Domain-Artificial%20Intelligence-06B6D4?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Multimodal%20AI-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Project-Development-F59E0B?style=flat-square" />
 
-<!-- ================= NAVIGATION ================= -->
+<br/><br/>
 
-<h2 align="center">🧭 EXPLORE THE PROJECT</h2>
+**[Explore Modules](#-the-three-ai-modules) · [Architecture](#-system-architecture) · [Screenshots](#-project-showcase) · [Installation](#-installation--setup) · [Developer](#-about-the-developer)**
 
-<p align="center">
-  <a href="#-overview">🏠 Overview</a> &nbsp; • &nbsp;
-  <a href="#-key-features">✨ Features</a> &nbsp; • &nbsp;
-  <a href="#-ai-modules">🧠 AI Modules</a>
-</p>
-
-<p align="center">
-  <a href="#-screenshots">📸 Screenshots</a> &nbsp; • &nbsp;
-  <a href="#-architecture">🏗️ Architecture</a> &nbsp; • &nbsp;
-  <a href="#-technology-stack">🛠️ Tech Stack</a>
-</p>
-
-<p align="center">
-  <a href="#-installation">⚙️ Installation</a> &nbsp; • &nbsp;
-  <a href="#-project-structure">📂 Structure</a> &nbsp; • &nbsp;
-  <a href="#-author">👩‍💻 Author</a>
-</p>
+</div>
 
 ---
 
-## 🌟 Overview
+# 🌌 01. Project Overview
 
-**MultiModal AI System** is an integrated Artificial Intelligence project designed to process and understand different forms of real-world input through multiple AI modules.
+**MultiModal AI System** is a modular Artificial Intelligence application designed to work with different forms of input data through specialized AI components.
 
-The platform brings together three major AI capabilities:
+Instead of focusing on only one type of data, this project explores three different AI domains in one system:
 
-- 🖼️ **Image Classification** — Recognizes fruit categories from images.
-- 🎙️ **Audio Classification** — Identifies sound categories from audio input.
-- 🧍 **Human Pose Detection** — Detects human body landmarks and demonstrates pose-related recognition.
+- 🖼️ **Computer Vision** — Image-based fruit classification.
+- 🎙️ **Audio Intelligence** — Recognition of sound categories.
+- 🧍 **Human Pose Analysis** — Pose-related visual analysis using MediaPipe.
 
-The project also includes a combined AI application and an interactive Streamlit dashboard to demonstrate multiple AI components in one organized environment.
+The project demonstrates how different machine learning and deep learning technologies can be organized into a unified application.
 
-### 💡 Project Vision
+## 💡 Project Vision
 
-To explore how different AI models can work with different types of real-world data and bring their capabilities together in one intelligent platform.
-
-### 🎯 Core Concept
-
-<p align="center">
-  <b>SEE 👁️ &nbsp; + &nbsp; HEAR 👂 &nbsp; + &nbsp; UNDERSTAND 🧠</b>
-  <br><br>
-  <b>ONE INTEGRATED MULTIMODAL AI SYSTEM 🚀</b>
-</p>
+To build a modular AI platform where different intelligent components can process different types of real-world input and demonstrate their predictions through an integrated workflow.
 
 ---
 
-<!-- NEXT: PART 2 - OBJECTIVES, FEATURES AND AI MODULES -->
+# 🧭 02. Explore the Project
 
-<!-- ================= PROJECT OBJECTIVES ================= -->
+<div align="center">
 
-## 🎯 Project Objectives
+| Section | Explore |
+|:---:|:---|
+| 🎯 | [Objectives](#-project-objectives) |
+| ✨ | [Key Features](#-key-features) |
+| 🧠 | [AI Modules](#-the-three-ai-modules) |
+| 🏗️ | [Architecture](#-system-architecture) |
+| 📸 | [Showcase](#-project-showcase) |
+| 🛠️ | [Technology Stack](#-technology-stack) |
+| ⚙️ | [Installation](#-installation--setup) |
+| ▶️ | [Run Application](#-running-the-project) |
+| 📂 | [Structure](#-project-structure) |
+| 🔮 | [Future Scope](#-future-enhancements) |
 
-The primary objective of this project is to develop an integrated multi-modal AI platform capable of processing different types of real-world input through specialized AI modules.
-
-### 🚀 What We Aim to Achieve
-
-- 🖼️ Build an image classification system using deep learning.
-- 🎙️ Develop an audio classification system for sound recognition.
-- 🧍 Explore human pose detection and body landmark analysis.
-- 🔗 Integrate multiple AI components into one application.
-- 📊 Create an interactive dashboard for model demonstrations.
-- ⚙️ Understand preprocessing, model inference and prediction workflows.
-- 💡 Explore practical applications of Artificial Intelligence and Computer Vision.
-
----
-
-<!-- ================= KEY FEATURES ================= -->
-
-## ✨ Key Features
-
-<table>
-<tr>
-<td width="50%">
-
-### 🖼️ Image Intelligence
-- Fruit image classification
-- Four prediction categories
-- Image preprocessing
-- Prediction confidence output
-
-</td>
-<td width="50%">
-
-### 🎙️ Audio Intelligence
-- Live audio classification
-- Sound recognition
-- Four sound categories
-- TensorFlow Lite inference
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🧍 Pose Intelligence
-- Human pose landmark detection
-- Attentive pose demonstration
-- Hand-raised pose demonstration
-- No-person detection state
-
-</td>
-<td width="50%">
-
-### 📊 Integrated Experience
-- Combined AI application
-- Streamlit dashboard
-- Visual prediction results
-- Modular project architecture
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-<!-- ================= AI MODULES ================= -->
+# 🎯 03. Project Objectives
 
-## 🧠 AI Modules — Deep Dive
+The main objectives of this project are:
 
-This project is organized into three specialized AI modules, each designed to process a different type of input.
+1. Develop an image classification module using a trained deep learning model.
+2. Build an audio classification module using TensorFlow Lite.
+3. Demonstrate human pose analysis using MediaPipe and OpenCV.
+4. Organize individual AI modules into a modular project structure.
+5. Develop an integrated application and an interactive dashboard.
+6. Understand real-time input processing and model inference.
+7. Explore practical applications of multimodal AI technologies.
 
-### 🖼️ 01. Image Classification Module
+---
 
-**Transforming images into intelligent predictions.**
+# ✨ 04. Key Features
 
-The Image Classification module uses a trained TensorFlow/Keras model to identify fruit categories from image input.
+| Feature | Description |
+|:---|:---|
+| 🖼️ Image Recognition | Classifies fruit images into supported categories. |
+| 🎙️ Sound Recognition | Recognizes supported audio categories. |
+| 🧍 Pose Analysis | Demonstrates human pose-related analysis. |
+| 🔗 Modular Design | Keeps AI components organized separately. |
+| 📊 Prediction Logging | Stores image prediction records in CSV format. |
+| 🖥️ Combined Application | Brings image and audio components into one local application. |
+| 🌐 Interactive Dashboard | Provides a Streamlit-based interface. |
 
-**Supported Prediction Classes**
+---
+
+# 🧠 05. The Three AI Modules
+
+## 🖼️ Module 01 — Image Classification
+
+<img src="https://img.shields.io/badge/MODULE-01-0EA5E9?style=for-the-badge" />
+
+**Objective:** Identify fruit categories from image input.
+
+### Supported Classes
 
 | Class | Description |
-|---|---|
-| 🍎 Apple | Identifies apple images |
-| 🍌 Banana | Identifies banana images |
-| 🍊 Orange | Identifies orange images |
-| 🖼️ No-Fruit Background | Identifies images without a supported fruit |
+|:---|:---|
+| 🍎 Apple | Apple image category |
+| 🍌 Banana | Banana image category |
+| 🍊 Orange | Orange image category |
+| 🌄 No-Fruit Background | Background or no-fruit category |
 
-**⚙️ Processing Pipeline**
+### Technical Details
 
-1. Capture or upload an image.
-2. Resize the image to `224 × 224`.
-3. Normalize pixel values.
-4. Pass the processed image to the trained model.
-5. Generate class predictions.
-6. Display the predicted result.
-7. Save prediction information in the CSV log.
+- Framework: TensorFlow / Keras
+- Input Image Size: 224 × 224
+- Model: `keras_model.h5`
+- Labels: `labels.txt`
+- Image preprocessing: Normalization to the model's expected input range.
+- Prediction Logging: `outputs/image_predictions/fruit_freshness_log.csv`
 
-**🔬 Model Details**
+### Model Files
 
-| Parameter | Information |
-|---|---|
-| Framework | TensorFlow / Keras |
-| Model Format | `.h5` |
-| Input Dimensions | 224 × 224 |
-| Model Location | `models/image/keras_model.h5` |
-| Label File | `models/image/labels.txt` |
-
----
-
-### 🎙️ 02. Audio Classification Module
-
-**Turning sound signals into meaningful predictions.**
-
-The Audio Classification module uses a TensorFlow Lite model to recognize different sound categories from audio input.
-
-**Supported Sound Classes**
-
-| Class | Description |
-|---|---|
-| 🔇 Background Noise | General background sound |
-| 👏 Clap | Hand-clapping sound |
-| 🤌 Snap | Finger-snapping sound |
-| 🎵 Whistle | Whistling sound |
-
-**⚙️ Processing Pipeline**
-
-1. Capture audio input.
-2. Prepare the audio signal.
-3. Format the audio according to the model's expected input.
-4. Run TensorFlow Lite inference.
-5. Obtain prediction scores.
-6. Display the predicted sound category.
-
-**🔬 Model Details**
-
-| Parameter | Information |
-|---|---|
-| Framework | TensorFlow Lite |
-| Model Format | `.tflite` |
-| Input Shape | `1 × 44032` |
-| Model Location | `models/audio_model/converted_tflite/` |
-| Label File | `labels.txt` |
-
----
-
-### 🧍 03. Human Pose Detection Module
-
-**Understanding human body positions through computer vision.**
-
-The Pose module explores human body landmark detection and pose-related activity recognition.
-
-**Demonstrated Pose Categories**
-
-| Category | Description |
-|---|---|
-| 🧑‍💻 Attentive | Demonstrates an attentive posture |
-| ✋ Hand Raised | Demonstrates a raised-hand posture |
-| 🧍 Distracted | Pose-related distracted state |
-| ⚠️ No Person Detected | No human detected in the camera view |
-
-**⚙️ Processing Pipeline**
-
-1. Capture webcam frames.
-2. Process frames using computer vision.
-3. Detect human body landmarks.
-4. Analyze pose-related information.
-5. Display the detection result.
-
-**🔬 Technologies & Model Assets**
-
-| Component | Information |
-|---|---|
-| Computer Vision | OpenCV |
-| Landmark Detection | MediaPipe |
-| Exported Model Assets | Teachable Machine Pose Model |
-| Model Files | `model.json`, `metadata.json`, `weights.bin` |
-
-**📌 Implementation Note**
-
-The current pose demonstration uses MediaPipe-based landmark processing and pose-related logic. Teachable Machine PoseNet model assets are included in the repository, but their complete inference pipeline is not yet integrated into the combined application.
-
----
-
-### 🔗 How the Three Modules Work Together
-
-| AI Module | Input | Output |
-|---|---|---|
-| 🖼️ Image AI | Image / Webcam | Fruit category |
-| 🎙️ Audio AI | Audio signal | Sound category |
-| 🧍 Pose AI | Webcam frames | Pose-related detection |
-
-**One platform. Three different input types. Multiple AI capabilities.** 🚀
-
----
-
-<!-- NEXT: PART 3 - SCREENSHOTS, ARCHITECTURE AND TECHNOLOGY STACK -->
-
-<!-- ================= SCREENSHOTS ================= -->
-
-## 📸 Project Screenshots — Visual Showcase
-
-Explore the visual demonstrations of the AI modules and their outputs.
-
-### 🎙️ Audio Classification
-
-<p align="center">
-  <img src="screenshots/audio_classifier_live.png" width="85%" alt="Live Audio Classification">
-</p>
-
-<p align="center">
-  <b>🎧 Live Audio Classification Interface</b><br>
-  Sound recognition using a trained TensorFlow Lite model.
-</p>
-
----
-
-### 🧍 Human Pose Detection Gallery
-
-<p align="center">
-  <img src="screenshots/pose_classifier_live.png" width="85%" alt="Live Pose Classifier">
-</p>
-
-<p align="center">
-  <b>🤖 Live Human Pose Detection</b><br>
-  Demonstration of webcam-based human pose processing.
-</p>
-
-<table>
-<tr>
-<td width="50%" align="center">
-  <img src="screenshots/pose_attentive.png" width="100%" alt="Attentive Pose">
-  <b>🧑‍💻 Attentive Pose</b>
-</td>
-<td width="50%" align="center">
-  <img src="screenshots/pose_hand_raised.png" width="100%" alt="Hand Raised Pose">
-  <b>✋ Hand Raised</b>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-  <img src="screenshots/pose_no_person_detected.png" width="75%" alt="No Person Detected">
-  <br>
-  <b>⚠️ No Person Detected</b>
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= ARCHITECTURE ================= -->
-
-## 🏗️ System Architecture
-
-The system follows a modular architecture where each AI module processes its respective input independently.
-
-### 🔄 High-Level Architecture
-
-```mermaid
-flowchart TD
-    A["🚀 MultiModal AI System"] --> B["🖼️ Image Input"]
-    A --> C["🎙️ Audio Input"]
-    A --> D["🧍 Webcam / Pose Input"]
-
-    B --> E["Image Preprocessing"]
-    C --> F["Audio Preprocessing"]
-    D --> G["Pose Landmark Processing"]
-
-    E --> H["Image Classification Model"]
-    F --> I["Audio TFLite Model"]
-    G --> J["MediaPipe Pose Processing"]
-
-    H --> K["Prediction Results"]
-    I --> K
-    J --> K
-
-    K --> L["Combined Application"]
-    K --> M["Streamlit Dashboard"]
+```text
+models/
+└── image/
+    ├── keras_model.h5
+    └── labels.txt
 ```
 
-### ⚙️ Processing Workflow
+---
 
-| Stage | Process | Purpose |
-|---|---|---|
-| 01 | Input Collection | Receive image, audio or webcam input |
-| 02 | Preprocessing | Prepare data for model processing |
-| 03 | Model Inference | Generate predictions or landmarks |
-| 04 | Result Processing | Interpret model output |
-| 05 | Visualization | Display results to the user |
-| 06 | Logging | Store supported prediction records |
+## 🎙️ Module 02 — Audio Classification
 
-### 🔗 Application Components
+<img src="https://img.shields.io/badge/MODULE-02-8B5CF6?style=for-the-badge" />
 
-- **Image Classifier:** Processes image input and predicts fruit categories.
-- **Audio Classifier:** Processes sound input and predicts sound classes.
-- **Pose Classifier:** Detects human body landmarks and demonstrates pose-related states.
-- **Combined Application:** Brings the individual modules into a single local application.
-- **Streamlit Dashboard:** Provides an interactive interface for image and audio demonstrations.
+**Objective:** Classify audio input into supported sound categories.
+
+### Supported Classes
+
+| Class | Description |
+|:---|:---|
+| 🔇 Background Noise | General background sound |
+| 👏 Clap | Clapping sound |
+| 👆 Snap | Finger snapping sound |
+| 📢 Whistle | Whistling sound |
+
+### Technical Details
+
+- Framework: TensorFlow Lite
+- Audio Processing: Librosa
+- Microphone Input: SoundDevice
+- Input Shape: ` [1, 44032] `
+- Model Format: `.tflite`
+
+### Model Files
+
+```text
+models/
+└── audio_model/
+    └── converted_tflite/
+        ├── soundclassifier_with_metadata.tflite
+        └── labels.txt
+```
 
 ---
 
-<!-- ================= TECHNOLOGY STACK ================= -->
+## 🧍 Module 03 — Human Pose Analysis
 
-## 🛠️ Technology Stack
+<img src="https://img.shields.io/badge/MODULE-03-06B6D4?style=for-the-badge" />
 
-The project uses a combination of deep learning, computer vision, audio processing and application development technologies.
+**Objective:** Demonstrate human pose-related analysis using computer vision.
 
-### 🐍 Programming Language
+### Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-</p>
+- MediaPipe
+- OpenCV
+- Python
 
-### 🧠 AI & Deep Learning
+### Pose Demonstration Categories
 
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white">
-  <img src="https://img.shields.io/badge/TensorFlow_Lite-4285F4?style=for-the-badge&logo=tensorflow&logoColor=white">
-</p>
+- 🧍 Attentive
+- ✋ Hand Raised
+- 🌀 Distracted
+- 🚫 No Person Detected
 
-### 👁️ Computer Vision
-
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge">
-</p>
-
-### 🎙️ Audio Processing
-
-<p>
-  <img src="https://img.shields.io/badge/Librosa-Audio_Processing-blueviolet?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SoundDevice-Audio_Input-0A9396?style=for-the-badge">
-</p>
-
-### 📊 Data & Visualization
-
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
-</p>
-
-### 🌐 Application & Development
-
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</p>
+**Implementation Note:** The current demonstration uses MediaPipe-based pose processing. The exported Teachable Machine PoseNet model assets are also included in the project, but the complete PoseNet inference pipeline is not yet integrated.
 
 ---
 
-<!-- NEXT: PART 4 - INSTALLATION, EXECUTION, PROJECT STRUCTURE AND FUTURE SCOPE -->
+# 🏗️ 06. System Architecture
 
-<!-- ================= INSTALLATION ================= -->
+The system is divided into three specialized processing modules.
 
-## ⚙️ Installation & Setup Guide
+```mermaid
+flowchart TB
+    A["MULTIMODAL AI SYSTEM"] --> B["Image Module"]
+    A --> C["Audio Module"]
+    A --> D["Pose Module"]
 
-Follow these steps to set up the MultiModal AI System on your local machine.
+    B --> E["Image Preprocessing"]
+    E --> F["TensorFlow / Keras Model"]
+    F --> G["Image Prediction"]
 
-### 📋 Prerequisites
+    C --> H["Audio Processing"]
+    H --> I["TensorFlow Lite Model"]
+    I --> J["Sound Prediction"]
 
-Before installation, make sure you have:
+    D --> K["MediaPipe / OpenCV"]
+    K --> L["Pose Analysis"]
 
-- 🐍 Python 3.11.8
-- 💻 Visual Studio Code
-- 🌐 Git (optional, for cloning)
-- 📷 Webcam for live image and pose demonstrations
-- 🎙️ Microphone for live audio classification
+    G --> M["Application Layer"]
+    J --> M
+    L --> M
 
-### 1️⃣ Clone the Repository
+    M --> N["Combined Application / Dashboard"]
+```
+
+## 🔄 Processing Workflow
+
+1. Receive image, audio or camera input.
+2. Process the input according to its modality.
+3. Pass processed data to the corresponding AI component.
+4. Generate a prediction or pose-related output.
+5. Display results through the application interface.
+6. Save supported prediction records where implemented.
+
+---
+
+# 📸 07. Project Showcase
+
+Real screenshots from the project are included below.
+
+## 🎙️ Audio Classification
+
+<p align="center">
+  <img src="screenshots/audio_classifier_live.png" width="85%" alt="Audio Classifier Live Screenshot"/>
+</p>
+
+## 🧍 Pose Classification Demonstrations
+
+<p align="center">
+  <img src="screenshots/pose_classifier_live.png" width="85%" alt="Pose Classifier Live"/>
+</p>
+
+<table>
+<tr>
+<td width="33%" align="center">
+<b>Attentive</b><br/>
+<img src="screenshots/pose_attentive.png" width="100%" alt="Attentive Pose"/>
+</td>
+<td width="33%" align="center">
+<b>Hand Raised</b><br/>
+<img src="screenshots/pose_hand_raised.png" width="100%" alt="Hand Raised Pose"/>
+</td>
+<td width="33%" align="center">
+<b>No Person</b><br/>
+<img src="screenshots/pose_no_person_detected.png" width="100%" alt="No Person Detected"/>
+</td>
+</tr>
+</table>
+
+---
+
+# 🛠️ 08. Technology Stack
+
+<div align="center">
+
+### Programming Language
+<img src="https://skillicons.dev/icons?i=python" />
+
+### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+
+### Development Tools
+<img src="https://skillicons.dev/icons?i=vscode,github" />
+
+</div>
+
+| Category | Technologies |
+|:---|:---|
+| Programming | Python |
+| Deep Learning | TensorFlow, Keras, TensorFlow Lite |
+| Computer Vision | OpenCV, MediaPipe |
+| Audio Processing | Librosa, SoundDevice |
+| Data Processing | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Machine Learning | Scikit-learn |
+| Dashboard | Streamlit |
+
+---
+
+# ⚙️ 09. Installation & Setup
+
+## Prerequisites
+
+- Python 3.11.8
+- Visual Studio Code
+- Webcam for camera-based demonstrations
+- Microphone for live audio input
+
+## Step 1 — Clone Repository
 
 ```bash
 git clone https://github.com/dhorajiyamisri/MultiModal-AI-System.git
 ```
 
-### 2️⃣ Navigate to the Project
+## Step 2 — Navigate to Project
 
 ```bash
 cd MultiModal-AI-System
 ```
 
-### 3️⃣ Create a Virtual Environment
+## Step 3 — Create Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4️⃣ Activate the Environment
+## Step 4 — Activate Environment
 
-**Windows PowerShell:**
+**Windows PowerShell**
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-### 5️⃣ Install Required Libraries
+## Step 5 — Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
@@ -492,171 +343,134 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Running the Application
+# ▶️ 10. Running the Project
 
-The project provides different entry points for initialization, combined execution and dashboard interaction.
-
-### 🧩 Project Initialization
+### Project Configuration
 
 ```bash
 python config.py
 ```
 
-This checks the project configuration.
+### Project Readiness Check
 
 ```bash
 python main.py
 ```
 
-This runs the main project readiness check.
-
-### 🔗 Combined AI Application
+### Combined AI Application
 
 ```bash
 python combined_app/src/combined_app.py
 ```
 
-Launches the combined local application with its image, audio and pose-related components.
-
-### 🌐 Streamlit Dashboard
+### Streamlit Dashboard
 
 ```bash
 streamlit run combined_app/dashboard/app.py
 ```
 
-Opens the interactive dashboard in your browser.
-
-**📌 Note:** Live webcam and microphone functionality depends on local device access and permissions. A cloud-hosted dashboard may require browser-based microphone input instead of direct `sounddevice` access.
+**Note:** `main.py` performs a project readiness check; it does not launch the complete application. Live device access depends on local permissions. Direct SoundDevice microphone capture may need adaptation for cloud deployment.
 
 ---
 
-<!-- ================= PROJECT STRUCTURE ================= -->
-
-## 📂 Project Structure
-
-The repository is organized into modular folders to keep models, implementation files, documentation and outputs separate.
+# 📂 11. Project Structure
 
 ```text
 MultiModal-AI-System/
 │
-├── 📁 audio_classifier/
-│   └── Audio classification module
+├── audio_classifier/
 │
-├── 📁 image_classifier/
-│   └── Image classification module
+├── image_classifier/
 │
-├── 📁 pose_classifier/
-│   ├── 📁 my-pose-model/
+├── pose_classifier/
+│   ├── my-pose-model/
 │   │   ├── model.json
 │   │   ├── metadata.json
 │   │   └── weights.bin
-│   └── 📁 src/
+│   └── src/
 │
-├── 📁 combined_app/
-│   ├── 📁 dashboard/
+├── combined_app/
+│   ├── dashboard/
 │   │   └── app.py
-│   ├── 📁 src/
+│   ├── src/
 │   │   └── combined_app.py
 │   └── CONCEPTS.md
 │
-├── 📁 models/
-│   ├── 📁 image/
-│   │   ├── keras_model.h5
-│   │   └── labels.txt
-│   └── 📁 audio_model/
-│       └── 📁 converted_tflite/
-│           ├── soundclassifier_with_metadata.tflite
-│           └── labels.txt
+├── models/
+│   ├── image/
+│   └── audio_model/
+│       └── converted_tflite/
 │
-├── 📁 data/
-├── 📁 docs/
-├── 📁 outputs/
-├── 📁 screenshots/
+├── data/
+├── docs/
+├── outputs/
+├── screenshots/
 │
-├── ⚙️ config.py
-├── 🚀 main.py
-├── 📦 requirements.txt
-├── 📄 .env.example
-├── 📄 .gitignore
-├── 📄 LICENSE
-└── 📘 README.md
+├── config.py
+├── main.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 ---
 
-## 📚 Additional Documentation
+# 🔮 12. Future Enhancements
 
-The repository also includes supporting documentation for understanding the project.
+The project can be extended with the following improvements:
 
-| Resource | Purpose |
-|---|---|
-| `combined_app/CONCEPTS.md` | Concepts and implementation explanations |
-| `docs/architecture/` | Architecture documentation |
-| `docs/concepts/` | Technical concepts |
-| `docs/dataset_info/` | Dataset information |
-| `docs/model_evaluation/` | Model evaluation documentation |
-| `docs/references/` | References and resources |
-| `docs/user_guide/` | User guide |
+- Complete Teachable Machine PoseNet inference integration.
+- Improved audio classification performance and evaluation.
+- Additional image and audio categories.
+- Detailed accuracy, precision, recall and F1-score reports.
+- More advanced real-time multimodal integration.
+- Browser-compatible audio input for cloud deployment.
+- Improved dashboard experience and deployment support.
 
 ---
 
-## 🔮 Future Scope
+# ⚠️ 13. Current Implementation Notes
 
-This project provides a foundation for further development in multi-modal Artificial Intelligence.
-
-### 🚀 Planned Improvements
-
-- 🧍 Integrate the complete Teachable Machine PoseNet inference pipeline.
-- 📊 Add detailed model evaluation metrics and visual reports.
-- 🎙️ Improve audio classification performance.
-- 🖼️ Expand image classification to additional categories.
-- 🔗 Enhance integration between all AI modules.
-- 🌐 Improve cloud deployment and browser-based input support.
-- ⚡ Explore more advanced real-time multi-modal processing.
+- Image and audio models are included in the repository.
+- Pose analysis currently uses a MediaPipe-based demonstration.
+- Full Teachable Machine PoseNet inference integration remains pending.
+- Model performance metrics should be added after a formal evaluation.
+- Cloud deployment may require changes to local microphone and webcam input handling.
 
 ---
 
-## ⚠️ Current Implementation Notes
+# 👩‍💻 14. About the Developer
 
-- Image and audio models are included with their label files.
-- The combined application provides an integrated demonstration.
-- The Streamlit dashboard currently provides image and audio interfaces.
-- The pose module uses MediaPipe-based processing for its current demonstration.
-- Full Teachable Machine PoseNet inference integration remains a future improvement.
+<div align="center">
 
----
+### MISARI DHORAJIYA
 
-<!-- ================= AUTHOR ================= -->
+**AI & ML with Data Science Learner**
 
-## 👩‍💻 About the Developer
+Interested in Artificial Intelligence, Machine Learning, Deep Learning and practical AI applications.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Developed%20By-Misari%20Dhorajiya-0EA5E9?style=for-the-badge">
-</p>
+<br/>
 
-<h3 align="center">✨ Misari Dhorajiya</h3>
+<a href="https://github.com/dhorajiyamisri">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
+</a>
 
-<p align="center">
-  AI & ML with Data Science Learner<br>
-  Passionate about Artificial Intelligence, Machine Learning and Deep Learning.
-</p>
-
-<p align="center">
-  <a href="https://github.com/dhorajiyamisri">
-    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github">
-  </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <b>🚀 SEE. HEAR. UNDERSTAND. PREDICT.</b>
-  <br><br>
-  Built with ❤️, curiosity and Artificial Intelligence.
-  <br>
-  <b>Thank You for Exploring This Project! 💙</b>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="#-multimodal-ai-system">⬆️ Back to Top</a>
-</p>
+## 💙 SEE. HEAR. UNDERSTAND. PREDICT.
+
+**Built with curiosity, learning and Artificial Intelligence.**
+
+⭐ If you find this project interesting, consider giving it a star!
+
+<a href="#-multimodal-ai-system">⬆ Back to Top</a>
+
+</div>
+
+<!-- END OF README -->
