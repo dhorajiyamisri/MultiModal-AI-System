@@ -289,17 +289,6 @@ The current pose demonstration uses MediaPipe-based landmark processing and pose
 
 Explore the visual demonstrations of the AI modules and their outputs.
 
-### 🎙️ Audio Classification
-
-<p align="center">
-  <img src="screenshots/audio_classifier_live.png" width="85%" alt="Live Audio Classification">
-</p>
-
-<p align="center">
-  <b>🎧 Live Audio Classification Interface</b><br>
-  Sound recognition using a trained TensorFlow Lite model.
-</p>
-
 ---
 
 ### 🧍 Human Pose Detection Gallery
